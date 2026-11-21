@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luoxuan Zhou | 周洛玄</title>
+  <meta name="description" content="Luoxuan Zhou, undergraduate in Information Security at Hunan University. Research interests: AI safety, Video LLM safety, diffusion model privacy and provenance.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+  <header class="intro">
+    <div class="intro-text">
+      <h1>Luoxuan Zhou <span class="cn">周洛玄</span></h1>
+      <p>
+        I am an undergraduate student (Class of 2028) majoring in Information Security at the
+        College of Computer Science and Electronic Engineering, <a href="https://www.hnu.edu.cn/">Hunan University</a>.
+        My core-course GPA is 3.77 (rank 4/51).
+      </p>
+      <p>
+        My research focuses on <b>AI safety</b>, especially the <b>safety of video large language models</b>
+        and the <b>privacy and provenance of diffusion models</b> (membership inference, watermarking, and provenance verification).
+        In summer 2026, I was a research assistant at the
+        <a href="https://airs.cuhk.edu.cn/">Shenzhen Institute of Artificial Intelligence and Robotics for Society (AIRS)</a>.
+      </p>
+      <p>
+        I am actively looking for research opportunities. Feel free to reach out!
+      </p>
+      <p class="links">
+        <span>3384562304 [at] qq.com</span> &nbsp;/&nbsp;
+        <a href="https://github.com/zhou2030109-glitch">GitHub</a>
+      </p>
+    </div>
+    <img class="avatar" src="images/profile.jpg" alt="Luoxuan Zhou">
+  </header>
+
+  <section>
+    <h2>Research</h2>
+    <p class="muted">Papers currently under double-blind review are described by topic only; titles and links will be added after the review period.</p>
+
+    <div class="item">
+      <div class="item-title">Training-free hidden-harm detection for Video LLMs</div>
+      <div class="item-meta"><b>First author</b> &middot; Under review at CVPR 2027</div>
+      <p>
+        A training-free framework that keeps the Video LLM frozen and combines priority-guided fixation, targeted visual
+        reconstruction, and calibrated reporting to detect covert harmful content from 16 input frames. On 1,200 harmful videos,
+        it reduces the average miss rate of LLaVA-Video from 96.2% to 48.2% and VideoLLaMA2 from 82.3% to 30.7%, reaching AUROC 0.92 / 0.91
+        for harmful vs. clean videos.
+      </p>
+    </div>
+
+    <div class="item">
+      <div class="item-title">Preventing provenance backdating attacks in diffusion models</div>
+      <div class="item-meta">Third author &middot; Under review at AAAI 2027</div>
+      <p>
+        Defends against forged historical provenance in diffusion-model watermarking with one-way evolving keys,
+        image&ndash;epoch binding, and commit-then-erase sealing. Forgery acceptance drops to 1.5% / 3.5% on SD1.4 / SDXL.
+      </p>
+    </div>
+
+    <div class="item">
+      <div class="item-title">Black-box membership inference attacks for diffusion models</div>
+      <div class="item-meta">Fifth author &middot; Under review at AAAI 2027</div>
+      <p>
+        Reproduced and benchmarked black-box membership inference baselines (SecMI, PIA, ReDiffuse) for the main comparison table.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="item">
+      <div class="item-title">Shenzhen Institute of Artificial Intelligence and Robotics for Society (AIRS)</div>
+      <div class="item-meta">Research Assistant &middot; Jul. 2026 &ndash; Aug. 2026</div>
+      <ul>
+        <li>Mathematical modeling for multi-robot path planning: task allocation, path conflicts, objectives and constraints.</li>
+        <li>Link-health checking and real-time pose visualization for a 42-camera optical + inertial motion-capture system; UWB localization tests.</li>
+        <li>URDF/STL 3D rendering and interaction in C#/.NET + WPF, communicating with ROS via rosbridge/WebSocket.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="item">
+      <div class="item-title"><a href="https://github.com/zhou2030109-glitch/Remit">Remit</a>: Multi-Agent Workbench for Mathematical Modeling</div>
+      <p>
+        Coordinator, modeling, coding, and writing agents collaborate from problem analysis to paper writing, with checkpoint
+        recovery, retry on failure, SSE streaming, LaTeX editing, and PDF export.
+      </p>
+    </div>
+    <div class="item">
+      <div class="item-title">Equipment Maintenance Knowledge Retrieval System</div>
+      <div class="item-meta">China Software Cup, Track A1 &middot; Built independently &middot; Regional Third Prize</div>
+      <p>
+        RAG system with vector / BM25 / knowledge-graph hybrid retrieval, query rewriting, LLM reranking, and citation tracing.
+        Built with FastAPI, Vue 3, and Docker Compose, and adapted to LoongArch / Kylin OS.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Honors &amp; Awards</h2>
+    <ul class="awards">
+      <li><span>National First Prize, 7th "Huashu Cup" Mathematical Contest in Modeling (Team Leader), 2026</span></li>
+      <li><span>Provincial First Prize (Hunan), China Undergraduate Mathematical Contest in Modeling</span></li>
+      <li><span>Regional Third Prize, 15th China Software Cup (Team Leader)</span></li>
+      <li><span>Regional Third Prize, Huawei Software Elite Challenge (Team Leader)</span></li>
+      <li><span>Provincial Third Prize (Hunan), Chinese Collegiate Computing Competition</span></li>
+      <li><span>Provincial Third Prize (Hunan), Cross-Strait Computer Innovation Contest (Team Leader)</span></li>
+      <li><span>Changjiang Environment Scholarship</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <p>
+      <b>Programming:</b> Python, C, C#/.NET/WPF, Linux, Git, Docker, FastAPI, Vue 3, ROS/rosbridge<br>
+      <b>Language:</b> Chinese (native), English (CET-4: 548)
+    </p>
+  </section>
+
+  <footer>Last updated: Nov. 2026</footer>
+</main>
+</body>
+</html>
